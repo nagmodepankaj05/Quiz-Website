@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Affairs & General Awareness Quizes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Exo:ital,wght@0,100..900;1,100..900&family=Gabarito&family=Lobster&family=Tagesschrift&family=Tangerine:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="htmlQuize.css">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <div class="logo">
+                <h1><a href="index.html">QuizeTaker.Com</a></h1>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div class="card" id="app">
+            <header>
+                <div>
+                    <h1>Lightweight Quiz</h1>
+                    <div class="meta" id="meta">Practice session — instant feedback</div>
+                </div>
+                <div style="text-align:right">
+                    <div class="timer" id="timer">00:30</div>
+                    <div class="meta" id="scoreMini">Score: 0</div>
+                </div>
+            </header>
+
+            <div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
+
+            <section class="question-area" id="questionArea" aria-live="polite">
+
+            </section>
+
+            <div class="controls">
+                <button class="secondary" id="prevBtn">Previous</button>
+                <button class="secondary" id="nextBtn">Next</button>
+                <div style="flex:1"></div>
+                <button class="secondary" id="shuffleBtn">Shuffle</button>
+                <button class="primary" id="startBtn">Restart Quiz</button>
+            </div>
+
+            <section class="results" id="results" hidden></section>
+        </div>
+    </main>
+    <script src="currentScript.js"></script>
+</body>
+
+</html>

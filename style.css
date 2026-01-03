@@ -1,0 +1,490 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+.navbar {
+    display: flex;
+    width: 100%;
+    height: 60px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px;
+    box-shadow: 2px 2px 2px 2px gray;
+    background-color: #254D70;
+}
+
+.navbar .logo {
+    display: flex;
+    font-size: 30px;
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: italic;
+    color: #F5EEDD;
+}
+
+.quize-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    background-color: #96917c;
+}
+
+.quize-box {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px black;
+    background-color: #DDC3C3;
+    transition: transform .3s ease-in-out;
+}
+
+.quize-box:hover {
+    transform: scale(1.04);
+}
+
+.img-box {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.desc-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.desc-sec button {
+    width: 100%;
+    max-width: 200px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: #C1856D;
+    border: none;
+}
+
+.desc-sec button:hover {
+    transform: scale(1.05);
+}
+.quize-box-title h1 {
+    padding: 10px;
+    text-align: center;
+    background-color: #A6D6D6;
+    font-family: "Pacifico", cursive;
+    font-weight: 800;
+}
+.quize-box-title:hover {
+    border-bottom: 5px solid #5c1c8e;
+}
+.quize-menu-box {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100px;
+    background-color: #94B4C1;
+    justify-content: space-around;
+    align-items: center;
+}
+.quize-menu-box h3 {
+    font-family: "Pacifico", cursive;
+    font-weight: 800;
+}
+.menu-logo{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    text-align: center;
+    padding: 10px;
+}
+.menu-logo i {
+    font-size: 50px;
+}
+.menu-logo:hover {
+    background-color: #81a1bd;
+}
+.menu-logo:hover {
+    border-bottom: 5px solid #5c1c8e;
+}
+.goTop {
+    display: flex;
+    position: fixed;
+    z-index: 5;
+    bottom: 100px;
+    right: 100px;
+}
+
+.goTop button {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    font-size: 35px;
+    background-color: transparent;
+    color: red;
+    border: none;
+    cursor: pointer;
+}
+.goTop .topText {
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+}
+.goTop button:hover {
+    background-color: #81a1bd;
+    border-radius: 30%;
+    padding-top: 5px;
+}
+/* ✅ STICKY NAVBAR FIX */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+/* ✅ PROPER FLEX LAYOUT */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ✅ RIGHT SIDE CONTAINER */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ✅ STYLISH ROUND LOGO */
+.brand-logo {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Exo", sans-serif;
+    box-shadow: 0 0 10px rgba(255,0,100,0.6);
+    cursor: pointer;
+}
+
+/* ✅ AUTH BUTTONS */
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: "Exo", sans-serif;
+    transition: 0.3s;
+}
+
+.login-btn {
+    background-color: #00c6ff;
+    color: black;
+}
+
+.signup-btn {
+    background-color: #f7971e;
+    color: black;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+/* CATEGORY SCROLL SYSTEM */
+.category-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.category-bar {
+  display: flex;
+  gap: 25px;
+  padding: 10px 20px;
+  min-width: max-content;
+}
+
+/* AUTO SCROLLBAR STYLE */
+.category-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.category-wrapper::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border-radius: 10px;
+}
+
+/* CATEGORY BUTTON STYLE */
+.category-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 40px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.category-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 0, 100, 0.8);
+}
+
+.icon {
+  font-size: 22px;
+}
+
+/* update */
+/* ============================
+   🎯 PREMIUM QUIZ GRID
+============================= */
+.quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  background: linear-gradient(to right, #8ec5fc, #e0c3fc);
+}
+
+/* ============================
+   ✨ MODERN QUIZ CARD
+============================= */
+.quiz-card.modern {
+  position: relative;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+  transition: 0.4s ease;
+  color: white;
+}
+
+.quiz-card.modern:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+/* BADGE */
+.quiz-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  z-index: 2;
+}
+
+/* IMAGE */
+.quiz-image {
+  width: 100%;
+  height: 180px;
+  background: white;
+}
+
+.quiz-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+}
+
+/* CONTENT */
+.quiz-content {
+  padding: 18px;
+  text-align: center;
+}
+
+.quiz-content h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-family: "Exo", sans-serif;
+}
+
+.quiz-content p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 15px;
+}
+
+/* FOOTER */
+.quiz-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quiz-level {
+  background: rgba(255,255,255,0.2);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.play-btn {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: black;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.play-btn:hover {
+  background: linear-gradient(90deg, #f7971e, #ffd200);
+  transform: scale(1.1);
+}
+
+/* ============================
+   🏆 PREMIUM SECTION TITLES
+============================= */
+.section-title {
+  text-align: center;
+  padding: 30px 10px;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  border-top: 5px solid #ff512f;
+  border-bottom: 5px solid #dd2476;
+}
+
+.section-title h1 {
+  font-size: 32px;
+  font-family: "Lobster", cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.title-icon {
+  background: white;
+  color: #ff512f;
+  padding: 10px 14px;
+  border-radius: 50%;
+}
+
+.section-subtitle {
+  margin-top: 8px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  opacity: 0.85;
+}
+
+/* ============================
+   ✅ HORIZONTAL QUIZ SCROLLER
+============================= */
+
+.quiz-scroll-wrapper {
+  overflow-x: auto;
+  padding: 20px;
+  scroll-behavior: smooth;
+}
+
+/* hide scrollbar but keep scrolling */
+.quiz-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+.quiz-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border-radius: 10px;
+}
+
+/* Horizontal layout */
+.quiz-grid.horizontal {
+  display: flex;
+  gap: 25px;
+  min-width: max-content;
+  padding-bottom: 10px;
+}
+
+/* Fixed card width */
+.quiz-grid.horizontal .quiz-card {
+  flex: 0 0 280px;
+}
+.quiz-scroll-wrapper {
+  overflow-x: auto;
+  padding: 20px;
+}
+
+/* scrollbar */
+.quiz-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+.quiz-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border-radius: 10px;
+}
+
+/* FLEX GRID */
+.quiz-grid.horizontal {
+  display: flex;
+  gap: 25px;
+  width: 100%;
+}
+
+/* DEFAULT: cards stretch (LESS THAN 4) */
+.quiz-grid.horizontal .quiz-card {
+  flex: 1 1 0;
+  max-width: calc(25% - 20px);
+}
+
+/* WHEN MORE THAN 4 → enable scrolling */
+.quiz-grid.horizontal:has(.quiz-card:nth-child(5)) {
+  width: max-content;
+}
+
+/* WHEN MORE THAN 4 → fixed card width */
+.quiz-grid.horizontal:has(.quiz-card:nth-child(5)) .quiz-card {
+  flex: 0 0 280px;
+  max-width: 280px;
+}
+@media (max-width: 768px) {
+  .quiz-grid.horizontal .quiz-card {
+    max-width: 100%;
+  }
+}
+
